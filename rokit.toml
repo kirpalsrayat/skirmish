@@ -1,0 +1,4 @@
+# Toolchain for Project: Initium / Star Wars: Skirmish
+# `rokit install` installs the tools below. `rokit update` bumps to latest.
+[tools]
+rojo = "rojo-rbx/rojo@7.6.1"

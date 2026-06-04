@@ -1,0 +1,10 @@
+# Built place files (build these in Studio; don't commit them)
+/build/
+*.rbxl
+*.rbxlx
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+.idea/
